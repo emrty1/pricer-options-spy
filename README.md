@@ -75,7 +75,3 @@ pip install -r requirements.txt
 ```
 
 Le code est découpé en cellules (`# %%`) exécutables une à une dans VS Code. Les cellules 6 et 7 téléchargent les prix d'options en direct : les lancer pendant la séance de la bourse américaine.
-
-## Remarque
-
-Le code a été écrit avec l'aide d'une IA. La démarche, la vérification des résultats et leur interprétation sont personnelles.
